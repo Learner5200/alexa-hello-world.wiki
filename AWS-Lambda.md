@@ -1,0 +1,1 @@
+* Cloud service, responsible for running the code used in our Alexa skill.

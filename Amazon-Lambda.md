@@ -1,1 +1,0 @@
-* Responsible for running the code used in our Alexa skill.
